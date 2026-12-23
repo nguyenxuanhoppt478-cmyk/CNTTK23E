@@ -1,0 +1,41 @@
+C:\Users\Admin\Downloads\CNTTK23E\Hà Đức Minh - dtc245200002\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\bin\Debug\net10.0\Analytics.Worker.exe
+C:\Users\Admin\Downloads\CNTTK23E\Hà Đức Minh - dtc245200002\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\bin\Debug\net10.0\Analytics.Worker.deps.json
+C:\Users\Admin\Downloads\CNTTK23E\Hà Đức Minh - dtc245200002\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\bin\Debug\net10.0\Analytics.Worker.runtimeconfig.json
+C:\Users\Admin\Downloads\CNTTK23E\Hà Đức Minh - dtc245200002\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\bin\Debug\net10.0\Analytics.Worker.dll
+C:\Users\Admin\Downloads\CNTTK23E\Hà Đức Minh - dtc245200002\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\bin\Debug\net10.0\Analytics.Worker.pdb
+C:\Users\Admin\Downloads\CNTTK23E\Hà Đức Minh - dtc245200002\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\bin\Debug\net10.0\RabbitMQ.Client.dll
+C:\Users\Admin\Downloads\CNTTK23E\Hà Đức Minh - dtc245200002\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\bin\Debug\net10.0\System.Threading.RateLimiting.dll
+C:\Users\Admin\Downloads\CNTTK23E\Hà Đức Minh - dtc245200002\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\bin\Debug\net10.0\EduSubmit.Contracts.dll
+C:\Users\Admin\Downloads\CNTTK23E\Hà Đức Minh - dtc245200002\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\bin\Debug\net10.0\EduSubmit.Contracts.pdb
+C:\Users\Admin\Downloads\CNTTK23E\Hà Đức Minh - dtc245200002\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\obj\Debug\net10.0\Analytics.Worker.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\CNTTK23E\Hà Đức Minh - dtc245200002\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\obj\Debug\net10.0\Analytics.Worker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\CNTTK23E\Hà Đức Minh - dtc245200002\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\obj\Debug\net10.0\Analytics.Worker.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\CNTTK23E\Hà Đức Minh - dtc245200002\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\obj\Debug\net10.0\Analytics.Worker.AssemblyInfo.cs
+C:\Users\Admin\Downloads\CNTTK23E\Hà Đức Minh - dtc245200002\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\obj\Debug\net10.0\Analytics.Worker.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\CNTTK23E\Hà Đức Minh - dtc245200002\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\obj\Debug\net10.0\Analytics.Worker.sourcelink.json
+C:\Users\Admin\Downloads\CNTTK23E\Hà Đức Minh - dtc245200002\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\obj\Debug\net10.0\Analytic.79C5645E.Up2Date
+C:\Users\Admin\Downloads\CNTTK23E\Hà Đức Minh - dtc245200002\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\obj\Debug\net10.0\Analytics.Worker.dll
+C:\Users\Admin\Downloads\CNTTK23E\Hà Đức Minh - dtc245200002\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\obj\Debug\net10.0\refint\Analytics.Worker.dll
+C:\Users\Admin\Downloads\CNTTK23E\Hà Đức Minh - dtc245200002\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\obj\Debug\net10.0\Analytics.Worker.pdb
+C:\Users\Admin\Downloads\CNTTK23E\Hà Đức Minh - dtc245200002\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\obj\Debug\net10.0\Analytics.Worker.genruntimeconfig.cache
+C:\Users\Admin\Downloads\CNTTK23E\Hà Đức Minh - dtc245200002\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\obj\Debug\net10.0\ref\Analytics.Worker.dll
+C:\Users\nhbte\Downloads\PHÁT TRIỂN ỨNG DỤNG PHÂN TÁN\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\obj\Debug\net10.0\Analytics.Worker.dll
+C:\Users\nhbte\Downloads\PHÁT TRIỂN ỨNG DỤNG PHÂN TÁN\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\obj\Debug\net10.0\refint\Analytics.Worker.dll
+C:\Users\nhbte\Downloads\PHÁT TRIỂN ỨNG DỤNG PHÂN TÁN\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\obj\Debug\net10.0\Analytics.Worker.pdb
+C:\Users\nhbte\Downloads\PHÁT TRIỂN ỨNG DỤNG PHÂN TÁN\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\bin\Debug\net10.0\Analytics.Worker.exe
+C:\Users\nhbte\Downloads\PHÁT TRIỂN ỨNG DỤNG PHÂN TÁN\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\bin\Debug\net10.0\Analytics.Worker.deps.json
+C:\Users\nhbte\Downloads\PHÁT TRIỂN ỨNG DỤNG PHÂN TÁN\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\bin\Debug\net10.0\Analytics.Worker.runtimeconfig.json
+C:\Users\nhbte\Downloads\PHÁT TRIỂN ỨNG DỤNG PHÂN TÁN\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\bin\Debug\net10.0\Analytics.Worker.dll
+C:\Users\nhbte\Downloads\PHÁT TRIỂN ỨNG DỤNG PHÂN TÁN\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\bin\Debug\net10.0\Analytics.Worker.pdb
+C:\Users\nhbte\Downloads\PHÁT TRIỂN ỨNG DỤNG PHÂN TÁN\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\bin\Debug\net10.0\RabbitMQ.Client.dll
+C:\Users\nhbte\Downloads\PHÁT TRIỂN ỨNG DỤNG PHÂN TÁN\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\bin\Debug\net10.0\System.Threading.RateLimiting.dll
+C:\Users\nhbte\Downloads\PHÁT TRIỂN ỨNG DỤNG PHÂN TÁN\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\bin\Debug\net10.0\EduSubmit.Contracts.dll
+C:\Users\nhbte\Downloads\PHÁT TRIỂN ỨNG DỤNG PHÂN TÁN\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\bin\Debug\net10.0\EduSubmit.Contracts.pdb
+C:\Users\nhbte\Downloads\PHÁT TRIỂN ỨNG DỤNG PHÂN TÁN\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\obj\Debug\net10.0\Analytics.Worker.csproj.AssemblyReference.cache
+C:\Users\nhbte\Downloads\PHÁT TRIỂN ỨNG DỤNG PHÂN TÁN\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\obj\Debug\net10.0\Analytics.Worker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nhbte\Downloads\PHÁT TRIỂN ỨNG DỤNG PHÂN TÁN\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\obj\Debug\net10.0\Analytics.Worker.AssemblyInfoInputs.cache
+C:\Users\nhbte\Downloads\PHÁT TRIỂN ỨNG DỤNG PHÂN TÁN\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\obj\Debug\net10.0\Analytics.Worker.AssemblyInfo.cs
+C:\Users\nhbte\Downloads\PHÁT TRIỂN ỨNG DỤNG PHÂN TÁN\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\obj\Debug\net10.0\Analytics.Worker.csproj.CoreCompileInputs.cache
+C:\Users\nhbte\Downloads\PHÁT TRIỂN ỨNG DỤNG PHÂN TÁN\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\obj\Debug\net10.0\Analytic.79C5645E.Up2Date
+C:\Users\nhbte\Downloads\PHÁT TRIỂN ỨNG DỤNG PHÂN TÁN\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\obj\Debug\net10.0\Analytics.Worker.genruntimeconfig.cache
+C:\Users\nhbte\Downloads\PHÁT TRIỂN ỨNG DỤNG PHÂN TÁN\Bai7\EventDrivenNotificationSystem\src\Analytics.Worker\obj\Debug\net10.0\ref\Analytics.Worker.dll
